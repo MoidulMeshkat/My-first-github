@@ -1,0 +1,23 @@
+echo "# My-first-github" >> README.md  ---> eta lagbe na.
+
+# New repor jonno (1st step)
+->git init
+
+# git add README.md -> ekhan theke README.md hotiye . dibo (2nd step)
+-> git add .
+
+# Ekta computer er jonno eta ekbar e korte hbe 
+-> git config --global user.email "meshkatofficial01@gmail.com"
+-> git config --global user.name "MoidulMeshkat"
+
+#Commit korte hbe commit e meaningful kotha likha better (3rd step)
+->git commit -m "first commit"
+
+# (4th step)
+->git branch -M main
+
+# Ekta computer er jonno eta ekbar e korte hbe 
+git remote add origin https://github.com/MoidulMeshkat/My-first-github.git
+
+#(5th step)
+git push -u origin main
